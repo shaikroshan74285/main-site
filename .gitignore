@@ -1,0 +1,25 @@
+# Firebase config (secret)
+firebase-init.js
+
+# Firebase env
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# VS Code
+.vscode/
